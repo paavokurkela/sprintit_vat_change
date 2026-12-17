@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_sprintit_tax_change" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.account.sprintit.vat</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <div name="default_taxes_setting_container" position="inside">
+                <div class="col-12 col-lg-6 o_setting_box" title="VAT Wizard">
+                    <div class="o_setting_left_pane"/>
+                    <div class="o_setting_right_pane">
+                    <span class="o_form_label">VAT Wizard</span>
+                        <div class="text-muted">
+                            Take new taxes into use
+                        </div>
+                        <div class="mt8" id="import_new_taxes_sprintit">
+                            <button type="action" id="import_new_taxes" name="%(sprintit_vat_change.action_tax_creation_wizard)d" string="Import New Taxes and Update Defaults"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </field>
+    </record>
+</odoo>

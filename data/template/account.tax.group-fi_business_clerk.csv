@@ -1,0 +1,6 @@
+"id","name","country_id","tax_receivable_account_id","tax_payable_account_id","name@fi","name@sv_SE"
+"business_clerk_tax_group_25_5","VAT 25.5%","base.fi","account_clerk_1762","account_clerk_2935","ALV 25.5%","Moms 25.5%"
+"business_clerk_tax_group_24","VAT 24%","base.fi","account_clerk_1762","account_clerk_2935","ALV 24%","Moms 24%"
+"business_clerk_tax_group_14","VAT 14%","base.fi","account_clerk_1762","account_clerk_2935","ALV 14 %","Moms 14%"
+"business_clerk_tax_group_10","VAT 10%","base.fi","account_clerk_1762","account_clerk_2935","ALV 10 %","Moms 10%"
+"business_clerk_tax_group_0","VAT 0%","base.fi","account_clerk_1762","account_clerk_2935","ALV 0 %","Moms 0%"
